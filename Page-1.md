@@ -1,5 +1,5 @@
 # heading 1
-|Si|no|name|div
+|SI number|name|division 
 |---|----|---|
 |1|Aditya|H|
 |2|Satyam|B|
