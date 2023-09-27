@@ -1,2 +1,3 @@
-Welcome to the Aditya wiki!
-Need statement is ........
+# heading 1
+## heading 2
+### heading 3
