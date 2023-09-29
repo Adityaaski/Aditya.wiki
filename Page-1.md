@@ -1,8 +1,7 @@
 # heading 1
-|SI number|name|division 
-|---|----|---|
-|1|Aditya|H|
-|2|Satyam|B|
-
+|SI number|name|adress|hobbies|photo|
+|---|----|---|----|----|
+|1|Aditya|belgaum|playing|
+|2|Vaibhav|uttarkand|reading|
 ##heading 2
 ### heading 3
